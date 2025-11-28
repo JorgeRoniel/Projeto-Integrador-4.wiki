@@ -22,15 +22,15 @@
 
 
 # Requisitos não funcionais
-### Usabilidade
+### Usabilidade - RNF 01
 * Interface simples e intuitiva, de modo com que o usuário demore em media 5 minutos para conhecer toda a interface, e interface responsiva, com o sistema sendo possível utilizar no celular.
 
-### Segurança
+### Segurança - RNF 02
 * Dados dos usuários devem ser armazenados de forma segura, com controle de acesso por autenticação de usuário.
 
-### Desempenho
+### Desempenho - RNF 03
 * 
 
-### Escalabilidade
+### Escalabilidade - RNF 04
 * 
 

@@ -1,18 +1,18 @@
 # Requisitos Funcionais
-### Cadastrar livros 
+### Cadastrar livros - RF 01
 * O sistema deve permitir inserir novos livros com título, autor, categoria e ano.
 
-### Cadastrar Usuários
+### Cadastrar Usuários - RF 02
 * O sistema deve permitir registrar usuários com nome, endereço e contatos.
 
-### Busca por livros
+### Busca por livros - RF 03
 * O sistema deve permitir pesquisar livros por título, autor e categoria.
 
-### Avaliação de livros (nota)
-* O sistema deve permitir dar uma nota(em estrelas) nos livros lidos pelo usuário.
+### Avaliação de livros (nota) - RF 04
+* O sistema deve permitir dar uma nota(em estrelas, de 0 a 5) nos livros lidos pelo usuário.
 
-### Avaliação de livros (comentário)
-* O sistema deve permitir fazer um comentário nos livros lidos pelo usuário.
+### Avaliação de livros (comentário) - RF 05
+* O sistema deve permitir fazer um comentário, de no máximo 255 caracteres, nos livros lidos pelo usuário.
 
 ### Notificação de lista de desejo
 * O sistema deve notificar o usuário quando um livro na sua lista de desejos estiver disponível.
@@ -23,14 +23,14 @@
 
 # Requisitos não funcionais
 ### Usabilidade
-* Interface simples, intuitiva e responsiva.
+* Interface simples e intuitiva, de modo com que o usuário demore em media 5 minutos para conhecer toda a interface, e interface responsiva, com o sistema sendo possível utilizar no celular.
 
 ### Segurança
-* Dados dos usuários devem ser armazenados de forma segura, com controle de acesso por login.
+* Dados dos usuários devem ser armazenados de forma segura, com controle de acesso por autenticação de usuário.
 
 ### Desempenho
-Buscas por livros devem retornar resultados rápidos.
+* 
 
 ### Escalabilidade
-Deve suportar aumento de livros e usuários sem perda significativa de desempenho.
+* 
 

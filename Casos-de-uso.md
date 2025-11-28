@@ -44,7 +44,7 @@
 * * Usuário escreve um comentário(opcional)
 * * Sistema atualiza a nota geral do livro contando com a media das somas das notas dadas adicionando a do usuário
 
-### Notificar - CDU011
+### Notificar - CDU04
 * **Pré-requisito:** Ter uma conta no sistema
 * **Ator principal:** Sistema
 * **Interessados:**
@@ -54,3 +54,16 @@
 * * Sistema notifica o usuário dos seguintes ocorridos:
 * * * Livro está perto de lançar
 * * * Livro lançou
+
+### Editar Avaliação - CDU05
+* **Pré-requisito:** Ter uma conta no sistema
+* **Ator principal:** Usuário
+* **Interessados:**
+* * Usuário deseja editar sua nota e/ou comentário
+* **Garantia de sucesso**: Usuário consegue editar sua Avaliação do livro
+* **Fluxo Principal:**
+* * A funcionalidade "Meus livros" é acessada
+* * Usuário clica no ícone do livro desejado
+* * Usuário edita a nota em estrelas
+* * Usuário edita seu comentário (opcional)
+* * Sistema atualiza a nota geral do livro contando com a media das somas das notas dadas substituindo a nota do usuário

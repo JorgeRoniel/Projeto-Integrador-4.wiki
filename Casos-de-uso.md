@@ -33,6 +33,7 @@
 
 ### Avaliação de livro - CDU003
 * **Ator principal:** Usuário
+* **Pré-requisito:** Ter uma conta no sistema
 * **Interessados:**
 * * Usuário deseja avaliar um livro que leu
 * **Garantia de sucesso:** Usuário consegue avaliar o livro que leu

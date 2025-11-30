@@ -79,4 +79,4 @@
 * * Sistema atualiza a nota geral do livro contando com a media das somas das notas dadas substituindo a nota do usuário
 * **Diagrama UML:**
 
-![caso de uso 5](https://i.imgur.com/BawxpX3_d.webp?maxwidth=760&fidelity=grand)
+![caso de uso 5](https://i.imgur.com/1d3gPjf.png)

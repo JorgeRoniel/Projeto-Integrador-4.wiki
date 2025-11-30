@@ -12,7 +12,8 @@
 * **Fluxo Alternativo:**
 * 1. E-mail já existe no sistema
 * * * Sistema pede para que o usuário informe um e-mail que ainda não foi usado para cadastro de conta
-
+* **Diagrama UML:**
+![caso de uso 1](https://i.imgur.com/xfXTwYs_d.webp?maxwidth=760&fidelity=grand)
 
 ### Busca de um livro - CDU002
 * **Pré-requisito:** Não tem
@@ -28,7 +29,8 @@
 * **Fluxo Alternativo:**
 * 1. Livro não encontrado
 * * * Sistema pede para que o usuário informe um livro que esteja disponível
-
+* **Diagrama UML:**
+![caso de uso 2](https://i.imgur.com/R62uU4e_d.webp?maxwidth=760&fidelity=grand)
 
 
 ### Avaliação de livro - CDU003
@@ -43,6 +45,8 @@
 * * Usuário da a nota em estrelas
 * * Usuário escreve um comentário(opcional)
 * * Sistema atualiza a nota geral do livro contando com a media das somas das notas dadas adicionando a do usuário
+* **Diagrama UML:**
+![caso de uso 3](https://i.imgur.com/okTN10x_d.webp?maxwidth=760&fidelity=grand)
 
 ### Notificar - CDU04
 * **Pré-requisito:** Ter uma conta no sistema
@@ -54,6 +58,8 @@
 * * Sistema notifica o usuário dos seguintes ocorridos:
 * * * Livro está perto de lançar
 * * * Livro lançou
+* **Diagrama UML:**
+![caso de uso 4](https://i.imgur.com/uA6zvqk_d.webp?maxwidth=760&fidelity=grand)
 
 ### Editar Avaliação - CDU05
 * **Pré-requisito:** Ter uma conta no sistema
@@ -67,3 +73,5 @@
 * * Usuário edita a nota em estrelas
 * * Usuário edita seu comentário (opcional)
 * * Sistema atualiza a nota geral do livro contando com a media das somas das notas dadas substituindo a nota do usuário
+* **Diagrama UML:**
+![caso de uso 5](https://i.imgur.com/BawxpX3_d.webp?maxwidth=760&fidelity=grand)

@@ -1,6 +1,6 @@
 # Casos de uso completos
 ### Criar uma conta - CDU001
-* **Pré-requisito:** Não tem
+* **Pré-requisito:** Estar na tela de cadastro
 * **Ator principal:** Usuário
 * **Interessados:**
 * * Usuário deseja utilizar as funcionalidades da aplicação
@@ -17,7 +17,7 @@
 ![caso de uso 1](https://i.imgur.com/xfXTwYs_d.webp?maxwidth=760&fidelity=grand)
 
 ### Busca de um livro - CDU002
-* **Pré-requisito:** Não tem
+* **Pré-requisito:** Estar na tela de busca
 * **Ator principal:** Usuário
 * **Interessados:**
 * * Usuário quer buscar um livro no sistema para ver suas avaliações
@@ -52,7 +52,7 @@
 ![caso de uso 3](https://i.imgur.com/okTN10x_d.webp?maxwidth=760&fidelity=grand)
 
 ### Notificar - CDU04
-* **Pré-requisito:** Ter uma conta no sistema
+* **Pré-requisito:** Ter uma conta no sistema e um ou mais livros na lista de desejos
 * **Ator principal:** Sistema
 * **Interessados:**
 * * Usuário deseja receber informações de seu livro na lista de desejo que ainda não lançou
@@ -66,7 +66,7 @@
 ![caso de uso 4](https://i.imgur.com/uA6zvqk_d.webp?maxwidth=760&fidelity=grand)
 
 ### Editar Avaliação - CDU05
-* **Pré-requisito:** Ter uma conta no sistema
+* **Pré-requisito:** Ter uma conta no sistema e ter avaliado um livro
 * **Ator principal:** Usuário
 * **Interessados:**
 * * Usuário deseja editar sua nota e/ou comentário

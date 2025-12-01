@@ -59,7 +59,7 @@
 * **Garantia de sucesso**: O aplicativo envia notificação quando algo relacionado ao livro acontece no sistema
 * **Fluxo Principal:**
 * * Sistema notifica o usuário dos seguintes ocorridos:
-* * * Livro está perto de lançar
+* * * Livro está perto de lançar (uma semana antes do lançamento)
 * * * Livro lançou
 * **Diagrama UML:**
 

@@ -32,10 +32,10 @@
 
 # Requisitos não funcionais
 ### Usabilidade - RNF001
-* A Interface é simples e intuitiva, de modo com que o usuário demore em media 5 minutos para conhecer toda a interface, contando com uma interface responsiva, sendo possível utilizar no celular.
+* A Interface é simples e intuitiva, de modo com que o usuário demore em media 5 minutos para conhecer toda a interface e conseguir utilizar o sistema, contando com uma interface responsiva, podendo ser visualizada em dispositivos  com diferentes tamanhos de tela (Desktop e Mobile).
 
 ### Segurança - RNF002
-* Os Dados dos usuários devem ser armazenados de forma segura em um banco de dados, com controle de acesso de conta por autenticação de usuário, com direito a recuperação de conta caso tenha esquecido sua senha.
+* Os Dados dos usuários devem ser armazenados de forma segura em um banco de dados, com controle de acesso de conta através da autenticação e autorização do usuário, com direito a recuperação de conta caso tenha esquecido sua senha.
 
 ### Desempenho - RNF003
 * O sistema deve ter tempo de resposta menor que 2 segundos para as solicitações do usuário.

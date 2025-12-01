@@ -28,6 +28,6 @@ Mesmo hoje em dia estando na era digital, as bibliotecas continuam sendo frequen
 **Justificativa:**
 A grande quantidade de livros em uma biblioteca, embora seja positivo, gera muita dúvida na hora da escolha, pois com tanta liberdade na hora de escolher, temos medo de se arrepender. Sem uma referência, o processo de escolha se torna algo mais demorado, e no caso de algo mais técnico, podemos escolher uma versão desatualizada. O projeto se justifica pela necessidade de modernizar a experiência da biblioteca, trazendo a facilidade das avaliações, que já são comuns em serviços de streamings ou até mesmo e-commerce, para o ambiente físico e acadêmico, otimizando o tempo de busca do leitor.
 
-** Impacto Social:**
+**Impacto Social:**
 * Compartilhamento do Conhecimento: O sistema permite que o conhecimento sobre a qualidade dos livros não fique apenas com especialistas, mas seja compartilhado entre os próprios usuários.
 * Melhoria no Desempenho Acadêmico: Para os estudantes, encontrar rapidamente os livros mais bem avaliados e recomendados para determinado assunto pode impactar diretamente na qualidade dos seus estudos e pesquisas.

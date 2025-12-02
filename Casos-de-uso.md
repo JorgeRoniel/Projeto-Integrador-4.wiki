@@ -59,8 +59,8 @@
 * **Garantia de sucesso**: O aplicativo envia notificação quando algo relacionado ao livro acontece no sistema
 * **Fluxo Principal:**
 * * Sistema notifica o usuário dos seguintes ocorridos:
-* * * Livro está perto de lançar (uma semana antes do lançamento)
-* * * Livro lançou
+* * Livro está perto de lançar (uma semana antes do lançamento)
+* * Livro lançou
 * **Diagrama UML:**
 
 ![caso de uso 4](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/de3e55459140bbd32ab9ca0714cda449c5ebda87/CDU04.drawio.svg)

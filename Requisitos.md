@@ -3,10 +3,10 @@
 * O sistema deve permitir inserir novos livros com título, autor, categoria e ano.
 
 ### Cadastrar Usuários - RF002 - Essencial
-* O sistema deve permitir registrar usuários com nome, nome de usuário, endereço e contatos.
+* O sistema deve permitir registrar usuários com nome, nome de usuário, contatos(e-mail e telefone) e senha.
 
 ### Editar Usuário - RF003 - Importante
-* O sistema deve permitir editar nome de usuários, foto de perfil, endereço e contatos.
+* O sistema deve permitir editar nome de usuários, foto de perfil, contatos(e-mail e telefone) e senha.
 
 ### Apagar conta - RF004 - Importante
 * O sistema deve permitir que o usuário consiga apagar sua própria conta.
@@ -21,7 +21,7 @@
 * O sistema deve permitir fazer um comentário, de no máximo 255 caracteres, nos livros lidos pelo usuário.
 
 ### Notificação de lista de desejo - RF008 - Desejável
-* O sistema deve notificar o usuário quando um livro na sua lista de desejos estiver disponível.
+* O sistema deve notificar o usuário, por meio do e-mail, quando um livro na sua lista de desejos estiver disponível.
 
 ### Nota geral - RF009 - Importante
 * O sistema deve conseguir calcular a nota geral de avaliação de usuários.
@@ -41,5 +41,5 @@
 * O sistema deve ter tempo de resposta menor que 2 segundos para as solicitações do usuário.
 
 ### Escalabilidade - RNF004
-* O sistema deve ser escalável a ponto de aguentar muitos usuários ao mesmo tempo sem que o sistema caia ou aconteça muitos erros
+* O sistema deve ser escalável a ponto de aguentar muitos usuários ao mesmo tempo sem que o sistema caia ou aconteça muitos erros.
 

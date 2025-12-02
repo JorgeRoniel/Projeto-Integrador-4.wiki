@@ -4,3 +4,7 @@
 
 ### Modelo Relacional:
 ![ModeloRelacional](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/2b05446ec1b0e885c87d2780189ba9e7d134bb07/Modelo-Relacional.drawio.svg)
+
+> Com o modelo Relacional pode-se observar a unicidade de notas para cada par de usuario-livro, e também podemos visualizar as chaves primárias e estrangeiras de cada relação:
+ * Chave Primária: Atributo Sublinhado
+ * Chave Estrangeira: Atributo com a linha da seta saindo (extremidade sem seta)

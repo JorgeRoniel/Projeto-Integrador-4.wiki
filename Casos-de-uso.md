@@ -14,7 +14,7 @@
 * * * Sistema pede para que o usuário informe um e-mail que ainda não foi usado para cadastro de conta
 * **Diagrama UML:**
 
-![caso de uso 1](https://i.imgur.com/xfXTwYs_d.webp?maxwidth=760&fidelity=grand)
+![caso de uso 1](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/591febf2048223918c51a77f0354fb59fb4382d6/CDU1.drawio.svg)
 
 ### Busca de um livro - CDU002
 * **Pré-requisito:** Estar na tela de busca
@@ -32,7 +32,7 @@
 * * * Sistema pede para que o usuário informe um livro que esteja disponível
 * **Diagrama UML:**
 
-![caso de uso 2](https://i.imgur.com/R62uU4e_d.webp?maxwidth=760&fidelity=grand)
+![caso de uso 2](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/591febf2048223918c51a77f0354fb59fb4382d6/CDU02.drawio.svg)
 
 
 ### Avaliação de livro - CDU003
@@ -49,7 +49,7 @@
 * * Sistema atualiza a nota geral do livro contando com a media das somas das notas dadas adicionando a do usuário
 * **Diagrama UML:**
 
-![caso de uso 3](https://i.imgur.com/okTN10x_d.webp?maxwidth=760&fidelity=grand)
+![caso de uso 3](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/591febf2048223918c51a77f0354fb59fb4382d6/CDU03.drawio.svg)
 
 ### Notificar - CDU04
 * **Pré-requisito:** Ter uma conta no sistema e um ou mais livros na lista de desejos
@@ -63,7 +63,7 @@
 * * * Livro lançou
 * **Diagrama UML:**
 
-![caso de uso 4](https://i.imgur.com/uA6zvqk_d.webp?maxwidth=760&fidelity=grand)
+![caso de uso 4](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/de3e55459140bbd32ab9ca0714cda449c5ebda87/CDU04.drawio.svg)
 
 ### Editar Avaliação - CDU05
 * **Pré-requisito:** Ter uma conta no sistema e ter avaliado um livro
@@ -79,4 +79,4 @@
 * * Sistema atualiza a nota geral do livro contando com a media das somas das notas dadas substituindo a nota do usuário
 * **Diagrama UML:**
 
-![caso de uso 5](https://i.imgur.com/1d3gPjf.png)
+![caso de uso 5](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/de3e55459140bbd32ab9ca0714cda449c5ebda87/CDU05.drawio.svg)

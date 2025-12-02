@@ -21,7 +21,7 @@
 * O sistema deve permitir fazer um comentário, de no máximo 255 caracteres, nos livros lidos pelo usuário.
 
 ### Notificação de lista de desejo - RF008 - Desejável
-* O sistema deve notificar o usuário, por meio do e-mail, quando um livro na sua lista de desejos estiver disponível.
+* O sistema deve notificar o usuário, por meio do e-mail, quando um livro na sua lista de desejos estiver disponível, também notificando o usuário uma semana antes da disponibilidade do livro.
 
 ### Nota geral - RF009 - Importante
 * O sistema deve conseguir calcular a nota geral de avaliação de usuários.

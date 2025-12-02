@@ -7,7 +7,7 @@ Mesmo hoje em dia estando na era digital, as bibliotecas continuam sendo frequen
 * Catálogo de Obras: Interface para busca e visualização dos livros disponíveis na biblioteca (organizados por título, autor e gênero).
 * Avaliações: Funcionalidade principal do sistema que permite os usuários atribuir notas (de 0 a 5 estrelas) e escrever comentários sobre os livros lidos.
 * Ranking: Exibição dos livros mais bem avaliados.
-* Lista de desejos: Funcionalidade do sistema que permite os usuários adicionarem um livro que vai chegar a biblioteca em uma lista de desejos para serem notificados uma semana antes de chegar
+* Lista de desejos: Funcionalidade do sistema que permite os usuários adicionarem livros que vão chegar a biblioteca em uma lista de desejos para serem notificados uma semana antes de chegar
 
 **O que NÃO será feito:**
 * Gestão de Empréstimos: O sistema não realizará o controle de retirada, devolução, renovação de livros ou cálculo de multas.

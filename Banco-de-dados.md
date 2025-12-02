@@ -8,3 +8,6 @@
 > Com o modelo Relacional pode-se observar a unicidade de notas para cada par de usuario-livro, e também podemos visualizar as chaves primárias e estrangeiras de cada relação:
 > * Chave Primária: Atributo Sublinhado
 > * Chave Estrangeira: Atributo com a linha da seta saindo (extremidade sem seta)
+
+### Modelo ER (Tabelado)
+![Modelo tabelado](https://raw.githubusercontent.com/gist/Deyvib/3e373234be21e2621ad81320ce3b7fc1/raw/ffae09a3d4798fdf5e7ca7dd91bfdb85cb3a3301/ModeloERTabelado.svg)

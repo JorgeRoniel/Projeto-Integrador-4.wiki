@@ -332,7 +332,9 @@ Request body:
 *Retorno:*
 
 ```
-string
+{
+  "id_livro": 0
+}
 ```
 
 Insere um livro no banco de dados (Precisa de permissão -> ADMIN)

@@ -439,5 +439,7 @@ Retorna as informações de um dado livro
 
 Rota relacionada às estatísticas presentes no dashboard
 
+OBS: É apenas uma única rota GET que consultará o banco com SELECT's específicos sobre as estatísticas e retornará um único JSON com todos os parâmetros necessários do DashBoard
+
 Aguardando...
 

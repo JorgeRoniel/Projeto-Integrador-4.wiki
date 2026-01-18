@@ -431,3 +431,11 @@ Request body: No Request body
 
 Retorna as informações de um dado livro
 
+-------------------------------------------------------------------------
+
+### dashboard-controller
+
+Rota relacionada às estatísticas presentes no dashboard
+
+Aguardando...
+

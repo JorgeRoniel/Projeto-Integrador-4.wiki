@@ -212,6 +212,8 @@ Request body: No Request body
 ]
 ```
 
+Imagem do Swagger:
+
 ![imagem exemplo do swagger](https://i.imgur.com/Icahxxw.png)
 
 Retorna os livros avaliados pelo usuário

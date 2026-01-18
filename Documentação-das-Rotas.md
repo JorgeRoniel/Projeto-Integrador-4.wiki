@@ -291,6 +291,9 @@ Request body: No Request body
   "empty": true
 }
 ```
+Imagem do swagger:  
+
+![imagem exemplo do swagger](https://imgur.com/re4lnUU)
 
 Retorna todos os livros do banco de dados no formato de paginação
 

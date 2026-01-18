@@ -12,6 +12,10 @@ Rotas relacionadas à lista de desejos
 
 *Envio:*
 
+Parameters: No Parameters
+
+Request body:
+
 ```
 {
   "user_id": 0,
@@ -34,6 +38,10 @@ Alterna valor da notificação (TRUE, FALSE)
 
 *Envio:*
 
+Parameters: No Parameters
+
+Request body:
+
 ```
 {
   "user_id": 0,
@@ -54,6 +62,10 @@ Adiciona um livro à lista de desejos
 > DELETE /api/wishlist
 
 *Envio:*
+
+Parameters: No Parameters
+
+Request body:
 
 ```
 {
@@ -80,6 +92,10 @@ Rotas relacionadas ao usuário
 
 *Envio:*
 
+Parameters: No Parameters
+
+Request body:
+
 ```
 {
   "username": "string",
@@ -105,6 +121,10 @@ Cadastra usuário
 
 *Envio:*
 
+Parameters: No Parameters
+
+Request body:
+
 ```
 {
   "email": "string",
@@ -129,9 +149,13 @@ Login do usuário
 
 *Envio:*
 
+Parameters: Id
+
 ```
 URL: http://localhost:8080/api/user/1/wishlist
 ```
+
+Request body: No Request body
 
 *Retorno:*
 
@@ -161,9 +185,13 @@ Retorna os livros desejados pelos usuários
 
 *Envio:*
 
+Parameters: Id
+
 ```
 URL: http://localhost:8080/api/user/ratings/1
 ```
+
+Request body: No Request body
 
 *Retorno:*
 
@@ -196,6 +224,8 @@ Rotas relacionadas aos livros
 
 *Envio:*
 
+Parameters: Page
+
 ```
 {
   "page": 0,
@@ -205,6 +235,8 @@ Rotas relacionadas aos livros
   ]
 }
 ```
+
+Request body: No Request body
 
 *Retorno:*
 
@@ -268,6 +300,10 @@ Retorna todos os livros do banco de dados no formato de paginação
 
 *Envio:*
 
+Parameters: No Parameters
+
+Request body:
+
 ```
 {
   "titulo": "string",
@@ -299,9 +335,13 @@ Insere um livro no banco de dados (Precisa de permissão -> ADMIN)
 
 *Envio:*
 
+Parameters: Id
+
 ```
 URL: http://localhost:8080/api/book/1/rating
 ```
+
+Request body: No Request body
 
 *Retorno:*
 
@@ -327,6 +367,14 @@ Retorna todas as avaliações de um dado livro
 
 *Envio:*
 
+Parameters: Id
+
+```
+URL: http://localhost:8080/api/book/1/rating
+```
+
+Request body:
+
 ```
 {
   "user_id": 0,
@@ -349,9 +397,13 @@ Avalia um livro
 
 *Envio:*
 
+Parameters: Id
+
 ```
 URL: http://localhost:8080/api/book/1
 ```
+
+Request body: No Request body
 
 *Retorno:*
 

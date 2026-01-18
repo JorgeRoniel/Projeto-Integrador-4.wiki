@@ -6,6 +6,8 @@
 
 Rotas relacionadas à lista de desejos
 
+-------------------------------------------------------------------------
+
 > PUT /api/wishlist/notification
 
 *Envio:*
@@ -26,6 +28,8 @@ string
 
 Alterna valor da notificação (TRUE, FALSE)
 
+-------------------------------------------------------------------------
+
 > POST /api/wishlist
 
 *Envio:*
@@ -45,6 +49,8 @@ string
 
 Adiciona um livro à lista de desejos
 
+-------------------------------------------------------------------------
+
 > DELETE /api/wishlist
 
 *Envio:*
@@ -63,6 +69,8 @@ string
 ```
 
 Remove um livro da lista de desejos
+
+-------------------------------------------------------------------------
 
 ### user-controller
 
@@ -91,6 +99,8 @@ string
 
 Cadastra usuário
 
+-------------------------------------------------------------------------
+
 > POST /api/user/login
 
 *Envio:*
@@ -112,6 +122,8 @@ Cadastra usuário
 ```
 
 Login do usuário
+
+-------------------------------------------------------------------------
 
 > GET /api/user/{id}/wishlist
 
@@ -143,6 +155,8 @@ URL: http://localhost:8080/api/user/1/wishlist
 
 Retorna os livros desejados pelos usuários
 
+-------------------------------------------------------------------------
+
 > GET /api/user/ratings/{id}
 
 *Envio:*
@@ -171,6 +185,8 @@ URL: http://localhost:8080/api/user/ratings/1
 ```
 
 Retorna os livros avaliados pelo usuário
+
+-------------------------------------------------------------------------
 
 ### book-controller
 
@@ -246,6 +262,8 @@ Rotas relacionadas aos livros
 
 Retorna todos os livros do banco de dados no formato de paginação
 
+-------------------------------------------------------------------------
+
 > POST /api/book
 
 *Envio:*
@@ -275,6 +293,8 @@ string
 
 Insere um livro no banco de dados (Precisa de permissão -> ADMIN)
 
+-------------------------------------------------------------------------
+
 > GET /api/book/{id}/rating
 
 *Envio:*
@@ -301,6 +321,8 @@ URL: http://localhost:8080/api/book/1/rating
 
 Retorna todas as avaliações de um dado livro
 
+-------------------------------------------------------------------------
+
 > POST /api/book/{id}/rating
 
 *Envio:*
@@ -320,6 +342,8 @@ string
 ```
 
 Avalia um livro
+
+-------------------------------------------------------------------------
 
 > GET /api/book/{id}
 

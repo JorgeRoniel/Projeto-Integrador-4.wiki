@@ -1,8 +1,8 @@
-## Documentação da API
+# Documentação da API
 
-### Rotas
+## Rotas
 
-#### wish-list-controller
+### wish-list-controller
 
 Rotas relacionadas à lista de desejos
 
@@ -18,7 +18,7 @@ Adiciona um livro à lista de desejos
 
 Remove um livro da lista de desejos
 
-#### user-controller
+### user-controller
 
 Rotas relacionadas ao usuário
 
@@ -38,7 +38,7 @@ Retorna os livros desejados pelos usuários
 
 Retorna os livros avaliados pelo usuário
 
-#### book-controller
+### book-controller
 
 Rotas relacionadas aos livros
 

@@ -8,13 +8,59 @@ Rotas relacionadas à lista de desejos
 
 > PUT /api/wishlist/notification
 
+*Envio:*
+
+```
+{
+  "user_id": 0,
+  "book_id": 0,
+  "notification": true
+}
+```
+
+*Retorno:*
+
+```
+string
+```
+
 Alterna valor da notificação (TRUE, FALSE)
 
 > POST /api/wishlist
 
+*Envio:*
+
+```
+{
+  "user_id": 0,
+  "book_id": 0
+}
+```
+
+*Retorno:*
+
+```
+string
+```
+
 Adiciona um livro à lista de desejos
 
 > DELETE /api/wishlist
+
+*Envio:*
+
+```
+{
+  "user_id": 0,
+  "book_id": 0
+}
+```
+
+*Retorno:*
+
+```
+string
+```
 
 Remove um livro da lista de desejos
 
@@ -24,17 +70,105 @@ Rotas relacionadas ao usuário
 
 > POST /api/user/register
 
+*Envio:*
+
+```
+{
+  "username": "string",
+  "nome": "string",
+  "email": "string",
+  "senha": "string",
+  "telefone": "string",
+  "role": "ADMIN"
+}
+```
+
+*Retorno:*
+
+```
+string
+```
+
 Cadastra usuário
 
 > POST /api/user/login
+
+*Envio:*
+
+```
+{
+  "email": "string",
+  "senha": "string"
+}
+```
+
+*Retorno:*
+
+```
+{
+  "user_id": 0,
+  "token": "string"
+}
+```
 
 Login do usuário
 
 > GET /api/user/{id}/wishlist
 
+*Envio:*
+
+```
+URL: http://localhost:8080/api/user/1/wishlist
+```
+
+*Retorno:*
+
+```
+[
+  {
+    "id": 0,
+    "titulo": "string",
+    "autor": "string",
+    "imagem": [
+      "string"
+    ],
+    "media": 0,
+    "categorias": [
+      "string"
+    ],
+    "notificacao": true
+  }
+]
+```
+
 Retorna os livros desejados pelos usuários
 
 > GET /api/user/ratings/{id}
+
+*Envio:*
+
+```
+URL: http://localhost:8080/api/user/ratings/1
+```
+
+*Retorno:*
+
+```
+[
+  {
+    "id": 0,
+    "titulo": "string",
+    "autor": "string",
+    "imagem": [
+      "string"
+    ],
+    "media": 0,
+    "categorias": [
+      "string"
+    ]
+  }
+]
+```
 
 Retorna os livros avaliados pelo usuário
 
@@ -44,21 +178,172 @@ Rotas relacionadas aos livros
 
 > GET /api/book
 
+*Envio:*
+
+```
+{
+  "page": 0,
+  "size": 1,
+  "sort": [
+    "string"
+  ]
+}
+```
+
+*Retorno:*
+
+```
+{
+  "totalPages": 0,
+  "totalElements": 0,
+  "size": 0,
+  "content": [
+    {
+      "id": 0,
+      "titulo": "string",
+      "autor": "string",
+      "imagem": [
+        "string"
+      ],
+      "media": 0,
+      "categorias": [
+        "string"
+      ]
+    }
+  ],
+  "number": 0,
+  "sort": [
+    {
+      "direction": "string",
+      "nullHandling": "string",
+      "ascending": true,
+      "property": "string",
+      "ignoreCase": true
+    }
+  ],
+  "numberOfElements": 0,
+  "pageable": {
+    "offset": 0,
+    "sort": [
+      {
+        "direction": "string",
+        "nullHandling": "string",
+        "ascending": true,
+        "property": "string",
+        "ignoreCase": true
+      }
+    ],
+    "paged": true,
+    "pageSize": 0,
+    "pageNumber": 0,
+    "unpaged": true
+  },
+  "first": true,
+  "last": true,
+  "empty": true
+}
+```
+
 Retorna todos os livros do banco de dados no formato de paginação
 
 > POST /api/book
+
+*Envio:*
+
+```
+{
+  "titulo": "string",
+  "autor": "string",
+  "edicao": "string",
+  "ano_publicacao": 0,
+  "editora": "string",
+  "categorias": [
+    "string"
+  ],
+  "imagem": [
+    "string"
+  ],
+  "descricao": "string"
+}
+```
+
+*Retorno:*
+
+```
+string
+```
 
 Insere um livro no banco de dados (Precisa de permissão -> ADMIN)
 
 > GET /api/book/{id}/rating
 
+*Envio:*
+
+```
+URL: http://localhost:8080/api/book/1/rating
+```
+
+*Retorno:*
+
+```
+[
+  {
+    "username": "string",
+    "fotoDePerfil": [
+      "string"
+    ],
+    "nota": 0,
+    "comentario": "string",
+    "dataComentario": "2026-01-18"
+  }
+]
+```
+
 Retorna todas as avaliações de um dado livro
 
 > POST /api/book/{id}/rating
 
+*Envio:*
+
+```
+{
+  "user_id": 0,
+  "nota": 0,
+  "comentario": "string"
+}
+```
+
+*Retorno:*
+
+```
+string
+```
+
 Avalia um livro
 
 > GET /api/book/{id}
+
+*Envio:*
+
+```
+URL: http://localhost:8080/api/book/1
+```
+
+*Retorno:*
+
+```
+{
+  "id": 0,
+  "titulo": "string",
+  "autor": "string",
+  "categorias": [
+    "string"
+  ],
+  "descricao": "string",
+  "imagem": "string",
+  "media": 0
+}
+```
 
 Retorna as informações de um dado livro
 

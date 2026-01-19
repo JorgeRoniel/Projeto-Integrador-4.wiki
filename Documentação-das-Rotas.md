@@ -103,7 +103,7 @@ Request body:
   "email": "string",
   "senha": "string",
   "telefone": "string",
-  "role": "ADMIN"
+  "role": "USER"
 }
 ```
 

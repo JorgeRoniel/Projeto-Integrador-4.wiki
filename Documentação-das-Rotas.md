@@ -136,12 +136,74 @@ Request body:
 
 ```
 {
+  "token": "string",
   "user_id": 0,
-  "token": "string"
+  "username": "string",
+  "nome": "string",
+  "email": "string",
+  "foto": [
+    "string"
+  ],
+  "telefone": "string"
 }
 ```
 
 Login do usuário
+
+-------------------------------------------------------------------------
+
+> PUT /api/user/{id}/update
+
+*Envio:*
+
+Parameters: id
+
+Request body:
+
+```
+{
+  "username": "string",
+  "nome": "string",
+  "email": "string",
+  "senha": "string",
+  "foto": [
+    "string"
+  ],
+  "telefone": "string"
+}
+```
+
+*Retorno:*
+
+```
+string
+```
+
+Atualizar dados do usuário
+
+-------------------------------------------------------------------------
+
+> DELETE /api/user/{id}/delete
+
+*Envio:*
+
+Parameters: id
+
+Request body:
+
+```
+{
+  
+}
+```
+
+*Retorno:*
+
+```
+string
+```
+
+Deletar usuário
 
 -------------------------------------------------------------------------
 

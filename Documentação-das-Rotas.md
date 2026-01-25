@@ -364,6 +364,8 @@ Imagem do swagger:
 
 Retorna todos os livros do banco de dados no formato de paginação
 
+OBS: O parâmetro Page pode ser enviado como um .Json vazio = {}, com isso, o back-end irá usar um padrão de busca global. Ele só será útil no filtro.
+
 -------------------------------------------------------------------------
 
 > POST /api/book
@@ -494,6 +496,28 @@ Request body: No Request body
 ```
 
 Retorna as informações de um dado livro
+
+-------------------------------------------------------------------------
+
+> DELETE /api/book/{id}/delete
+
+*Envio:*
+
+Parameters: Id
+
+```
+URL: http://localhost:8080/api/book/1/delete
+```
+
+Request body: No Request body
+
+*Retorno:*
+
+```
+string
+```
+
+Deleta um livro do banco de dados
 
 -------------------------------------------------------------------------
 
